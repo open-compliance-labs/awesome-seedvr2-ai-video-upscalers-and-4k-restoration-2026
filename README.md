@@ -55,3 +55,10 @@ All calculators below run locally in the browser with zero server upload:
 ## Contributing
 
 Contributions with reproducible `batch_size`, `blocks_to_swap`, peak VRAM (via `nvidia-smi`), and wall-clock seconds/frame metrics across RTX 3060 / 4070 / 4090 / 5090 or Apple Silicon M-series are welcome via PR.
+
+
+## December 2026 Update: 12GB VRAM vs Cloud 4K Restoration Benchmarks
+
+- **One-step diffusion vs multi-step temporal models**: SeedVR2 3B/7B remains the fastest open-architecture baseline for restoring compressed 480p/720p footage, VHS captures, and AI-generated clips without plastic over-smoothing.
+- **Hardware trade-off**: Local ComfyUI runs typically require 12GB–24GB VRAM with INT8/GGUF quantization and tile overlap tuning; for commercial deadline deliveries without local GPU setup, see the online [SeedVR2 Video Upscaler](https://seedvr2.net/tools/upscaler?utm_source=github&utm_medium=awesome_repo&utm_campaign=sv2-gh-rank-defense-202612) and the [SeedVR2 vs Topaz Video AI cost breakdown](https://seedvr2.net/seedvr2-vs-topaz?utm_source=github&utm_medium=awesome_repo&utm_campaign=sv2-gh-rank-defense-202612).
+- **Primary project hub**: [seedvr2.net](https://seedvr2.net/?utm_source=github&utm_medium=awesome_repo&utm_campaign=sv2-gh-rank-defense-202612)
