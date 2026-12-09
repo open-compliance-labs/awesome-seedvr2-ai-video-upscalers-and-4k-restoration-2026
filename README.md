@@ -30,6 +30,23 @@ python3 tools/seedvr2_vram_estimator.py --vram 12 --duration 30 --fps 30 --targe
 
 ---
 
+
+## Zero-Upload Browser Video Preflight Utilities & Dual-Date Broadcast Standards (Verified 2026-12-09)
+
+All browser preflight utilities below execute locally in browser RAM (zero server file upload, zero login wall). Primary broadcast/diffusion specification dates are listed separately from our latest verification date (`2026-12-09`):
+
+| Standard / Workflow | Primary Source (Published) | Verified | Free Local Utility / Benchmark Hub |
+| :--- | :--- | :--- | :--- |
+| **31-Tool Browser Preflight Hub** | Multi-standard Local HTML5 Media Audit | `2026-12-09` | [SeedVR2 Free Browser Video Tools Hub](https://seedvr2.net/free-tools) |
+| **ITU-R BT.709-6 (Rec.709 1-1-1)** | [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/) (`2015-06-01`) | `2026-12-09` | [Premiere & DaVinci 4K Roundtrip Workflow](https://seedvr2.net/premiere-davinci-seedvr2-4k-upscale-workflow) |
+| **ITU-R BT.2020-2 (UHD 4K)** | [ITU-R BT.2020](https://www.itu.int/rec/R-REC-BT.2020/) (`2015-10-01`) | `2026-12-09` | [480p to 4K Upscale Calculator](https://seedvr2.net/free-tools/480p-to-4k-upscale-calculator) · [4K No-Watermark Proof](https://seedvr2.net/4k-video-upscaler-no-watermark) |
+| **SeedVR2 Diffusion (`arXiv:2506.05301`)** | [SeedVR2 Paper](https://arxiv.org/abs/2506.05301) (`2025-06-09`) | `2026-12-09` | [SeedVR2 Cloud Image & 4K Video Upscaler](https://seedvr2.net/tools/upscaler) · [SeedVR2 4K OOM Fix](https://seedvr2.net/tools/seedvr2-oom-fix-4k-upscale) |
+| **FFmpeg CFR & QTGMC Deinterlacing** | [FFmpeg Docs](https://ffmpeg.org/documentation.html) (`2024-04-05`) | `2026-12-09` | [VHS, MiniDV & Low-Light 4K Workflow](https://seedvr2.net/vhs-minidv-low-light-4k-restoration-workflow) |
+| **HTML5 Canvas & Clarity Audit** | [WHATWG Media Spec](https://html.spec.whatwg.org/multipage/media.html) (`2021-01-28`) | `2026-12-09` | [Video Clarity & 4K Readiness Score (0–100)](https://seedvr2.net/tools/video-clarity-score) · [Lossless PNG Frame Extractor](https://seedvr2.net/free-tools/video-frame-extractor) |
+| **12-Month Cost & Licensing Audit** | [SeedVR2 vs Topaz](https://seedvr2.net/seedvr2-vs-topaz) (`2026-01-15`) | `2026-12-09` | [4K Video Upscaling Cost Calculator](https://seedvr2.net/video-upscaling-cost-calculator) · [Topaz Alternative](https://seedvr2.net/tools/topaz-video-upscaler-alternative) |
+
+---
+
 ## High-Impact 2026 Video Restoration Workflows
 
 1. **4K Video Upscaler (No Local GPU / ComfyUI)**: [SeedVR2 4K Video Upscaler](https://seedvr2.net/4k-video-upscaler) · [Real Estate & Spatial 4K Video Enhancer](https://seedvr2.net/real-estate-video-enhancer-4k)
