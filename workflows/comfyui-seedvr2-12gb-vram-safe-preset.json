@@ -1,0 +1,18 @@
+{
+  "preset_name": "ComfyUI SeedVR2 12GB VRAM OOM-Safe 4K Preset (2026)",
+  "target_hardware": "RTX 3060 12GB / RTX 4070 12GB / RTX 4070 Super",
+  "temporal_batch_rule": "batch_size must satisfy 4n + 1 (never 1; minimum 5 for temporal consistency)",
+  "recommended_settings": {
+    "model_variant": "SeedVR2-3B-GGUF-Q4_K_M",
+    "precision": "fp8_e4m3fn",
+    "batch_size": 5,
+    "blocks_to_swap": 28,
+    "vae_encode_tiled": true,
+    "vae_decode_tiled": true,
+    "tile_size": 512,
+    "tile_overlap": 64,
+    "color_correction": "wavelet",
+    "offload_device": "cpu"
+  },
+  "cloud_fallback": "https://seedvr2.net/4k-video-upscaler"
+}
